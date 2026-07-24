@@ -1,0 +1,13 @@
+# This project uses npm. The authoritative dependency list is `package.json` (see `source code/package.json`).
+
+express
+mongoose
+body-parser
+bcryptjs
+jsonwebtoken
+nodemon (dev)
+
+# Install with:
+# cd "Project - Simple Library Management System/source code"
+# npm install
+# npm install --save-dev nodemon
